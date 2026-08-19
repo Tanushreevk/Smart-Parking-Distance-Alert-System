@@ -1,0 +1,19 @@
+SMART PARKING DISTANCE ALERT SYSTEM USING ARDUINO
+
+This project is an Arduino-based distance monitoring and alert system developed using an HC-SR04 ultrasonic sensor.
+
+The system measures the distance between the sensor and an object. Based on predefined distance thresholds, it provides visual and audio alerts using an LED and buzzer.
+
+The project was designed and tested virtually using the Wokwi Arduino simulator.
+
+OBJECTIVE
+
+To develop a simple embedded system that detects nearby objects and provides automatic warning alerts based on distance.
+
+APPLICATIONS
+
+- Smart parking assistance
+- Obstacle detection
+- Vehicle proximity warning
+- Robotics
+- Safety monitoring systems

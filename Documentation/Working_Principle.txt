@@ -1,0 +1,25 @@
+WORKING PRINCIPLE
+
+The HC-SR04 ultrasonic sensor is used to measure the distance of an object.
+
+1. Arduino sends a short trigger pulse to the HC-SR04.
+2. The sensor emits an ultrasonic wave.
+3. The wave reflects from the nearby object.
+4. The returning echo is detected by the ECHO pin.
+5. Arduino measures the time taken by the echo.
+6. The distance is calculated using the speed of sound.
+7. Arduino compares the distance with predefined thresholds.
+8. The LED and buzzer are controlled according to the detected distance.
+
+THRESHOLD CONDITIONS
+
+Distance greater than 30 cm:
+SAFE - LED OFF and Buzzer OFF
+
+Distance between 16 cm and 30 cm:
+CAUTION - LED ON and Buzzer OFF
+
+Distance 15 cm or less:
+WARNING - LED ON and Buzzer ON
+
+The system continuously monitors the distance and updates the alert status.
