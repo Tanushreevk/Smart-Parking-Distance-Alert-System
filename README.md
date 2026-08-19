@@ -1,6 +1,6 @@
-# ?? Smart Parking Distance Alert System
+#  Smart Parking Distance Alert System
 
-## ?? Project Overview
+##  Project Overview
 
 The **Smart Parking Distance Alert System** is an Arduino-based embedded system designed to detect the distance of nearby objects and provide automatic visual and audio alerts.
 
@@ -10,13 +10,13 @@ The project was designed and tested virtually using the **Wokwi Arduino Simulato
 
 ---
 
-## ?? Objective
+##  Objective
 
 To design and simulate a smart distance monitoring system that detects nearby objects and provides automatic warning alerts based on predefined distance thresholds.
 
 ---
 
-## ??? Components Used
+##  Components Used
 
 - Arduino UNO
 - HC-SR04 Ultrasonic Sensor
@@ -27,7 +27,7 @@ To design and simulate a smart distance monitoring system that detects nearby ob
 
 ---
 
-## ?? Working Principle
+##  Working Principle
 
 The HC-SR04 ultrasonic sensor sends an ultrasonic pulse through its TRIG pin.
 
@@ -35,19 +35,19 @@ When the pulse reaches an object, it is reflected back to the sensor. The ECHO p
 
 The distance is calculated using:
 
-**Distance = (Time × Speed of Sound) / 2**
+**Distance = (Time Ã— Speed of Sound) / 2**
 
 Arduino then compares the measured distance with predefined threshold values.
 
 | Distance | LED | Buzzer | Status |
 |----------|-----|--------|--------|
 | > 30 cm | OFF | OFF | ?? Safe |
-| 16–30 cm | ON | OFF | ?? Caution |
+| 16â€“30 cm | ON | OFF | ?? Caution |
 | = 15 cm | ON | ON | ?? Warning |
 
 ---
 
-## ?? Pin Connections
+##  Pin Connections
 
 | Component | Pin | Arduino Pin |
 |-----------|-----|-------------|
@@ -62,7 +62,7 @@ Arduino then compares the measured distance with predefined threshold values.
 
 ---
 
-## ?? Program
+##  Program
 
 The Arduino program continuously measures the distance and controls the LED and buzzer according to the detected distance.
 
@@ -72,7 +72,7 @@ The complete source code is available in:
 
 ---
 
-## ?? Simulation
+##  Simulation
 
 The project was simulated using **Wokwi** without requiring physical hardware.
 
@@ -80,21 +80,21 @@ The project was simulated using **Wokwi** without requiring physical hardware.
 
 ![Circuit](Screenshots/Circuit.png)
 
-### Safe Condition — 40 cm
+### Safe Condition â€” 40 cm
 
 ![Safe Condition](Screenshots/Safe_Condition.png)
 
-### Caution Condition — 25 cm
+### Caution Condition â€” 25 cm
 
 ![Caution Condition](Screenshots/Caution_Condition.png)
 
-### Warning Condition — 10 cm
+### Warning Condition â€” 10 cm
 
 ![Warning Condition](Screenshots/Warning_Condition.png)
 
 ---
 
-## ?? Results
+##  Results
 
 The system successfully detected simulated object distances and responded according to the predefined thresholds.
 
@@ -104,7 +104,7 @@ The system successfully detected simulated object distances and responded accord
 
 ---
 
-## ?? Applications
+##  Applications
 
 - Smart parking assistance
 - Vehicle proximity detection
@@ -114,7 +114,7 @@ The system successfully detected simulated object distances and responded accord
 
 ---
 
-## ?? Learning Outcomes
+##  Learning Outcomes
 
 Through this project, the following concepts were explored:
 
@@ -128,9 +128,9 @@ Through this project, the following concepts were explored:
 
 ---
 
-## ????? Project Type
+## Project Type
 
-**Internship Task 2 — Embedded Systems**
+**Internship Task 2 â€” Embedded Systems**
 
 **Platform:** Arduino UNO + Wokwi Simulation
 
@@ -138,12 +138,12 @@ Through this project, the following concepts were explored:
 
 ---
 
-## ?? Documentation
+##  Documentation
 
 Additional project documentation is available in the `Documentation` folder.
 
 ---
 
-## ?? Author
+##  Author
 
 **Tanushree V Katti**
